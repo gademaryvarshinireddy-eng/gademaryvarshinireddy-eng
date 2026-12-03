@@ -7,11 +7,11 @@ I'm passionate about technology, innovation, and building solutions that make a 
 
 **About Me**
 
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning at Karunya University.
-- 🤖 Interested in AI, Machine Learning, and Data Science.
-- 💻 Exploring Software Development and building projects.
-- 💡 Learning Product Management and product thinking.
-- 🌱 Always curious and excited to learn something new.
+- Pursuing B.Tech in Artificial Intelligence & Machine Learning at Karunya University.
+- Interested in AI, Machine Learning, and Data Science.
+- Exploring Software Development and building projects.
+- Learning Product Management and product thinking.
+- Always curious and excited to learn something new.
 
 **Technologies & Tools**
 
@@ -22,11 +22,11 @@ I'm passionate about technology, innovation, and building solutions that make a 
 
 **Projects**
 
-- 🌱 Smart Irrigation System using IoT
-- 📚 Personalized Library Management & Book Recommendation System
-- 📈 Stock Market Analysis using AI
-- 🔐 Secure Image Encryption System
-- 🏨 Hostel Management System
+-  Plant Disease detection using IoT
+-  Personalized Library Management & Book Recommendation System
+-  Stock Market Analysis using AI
+-  Secure Image Encryption System
+-  Hostel Management System
 
 **Currently Learning**
 
